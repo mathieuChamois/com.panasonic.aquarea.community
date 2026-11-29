@@ -1,2 +1,5 @@
 /.homeybuild/
 /node_modules
+
+# Decompiled sources of the Panasonic Android app (local reference only, never commit)
+/sources/
